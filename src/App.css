@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  @layer{
+  --color-pink: #FFAFA6;
+  --color-font: #FF1818;
+  --color-brown:#512222;
+}
+};

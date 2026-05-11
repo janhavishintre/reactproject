@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Ultra&display=swap');
+@font-face {
+  font-family: 'Heading';
+ src:url('https://fonts.googleapis.com/css2?family=Ultra&display=swap'); ;
+  font-weight: normal;
+  font-style: normal;
+};
+@import "tailwindcss";
+
+@theme {
+  
+ 
+  --font-Heading: 'Ultra';
+};
+
